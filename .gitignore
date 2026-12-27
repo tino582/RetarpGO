@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build / package artifacts (adjust as needed)
+dist/
+build/
+bin/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.zip
+*.tar.gz
+*.tar.xz
+*.7z
+
+# Temporary files
+*.log
+*.tmp
