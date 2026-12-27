@@ -1,28 +1,46 @@
-# OS files
-.DS_Store
-Thumbs.db
-Desktop.ini
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
 
-# Editor / IDE
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE / Editor
 .vscode/
 .idea/
 *.swp
 *~
 
-# Build / package artifacts (adjust as needed)
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build / distribution folders (common for cross-platform shipping)
 dist/
 build/
 bin/
 out/
-*.exe
-*.dll
-*.so
-*.dylib
+
+# Archives you attach only to releases
 *.zip
 *.tar.gz
 *.tar.xz
 *.7z
 
-# Temporary files
+# Temporary / logs
 *.log
 *.tmp
